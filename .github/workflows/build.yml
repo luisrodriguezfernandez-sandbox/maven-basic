@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - test_report_branch_qg
   pull_request:
     types: [opened, synchronize, reopened]
 
